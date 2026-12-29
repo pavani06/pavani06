@@ -38,15 +38,6 @@ This profile is the person and the questions. The repositories are the experimen
 - [macro-br-juros](https://github.com/pavani06/macro-br-juros): Brazilian interest-rate and implied-inflation curves as pure TypeScript functions.
 - [building-in-public](https://github.com/pavani06/building-in-public): where notes on what I build, what broke and what I learned will go.
 
----
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pavani06/pavani06/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pavani06/pavani06/output/github-contribution-grid-snake.svg" />
-  <img alt="Fernando's contribution graph" src="https://raw.githubusercontent.com/pavani06/pavani06/output/github-contribution-grid-snake.svg" />
-</picture>
 
 ---
 
